@@ -4,7 +4,7 @@ Driving a robot with Maximum Effort
 
 # Wiki Links
 
-- Reference Documents
+- [Reference Documents](https://github.com/Stranjyr/FlexBot/wiki/Reference-Documents)
 - Robot Diagrams
 
 # Robot Ideas
