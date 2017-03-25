@@ -4,3 +4,6 @@ http://www.choosemuse.com/
 
 # Motor Shield
 https://www.adafruit.com/product/81
+
+# Muscle Sensor
+http://www.advancertechnologies.com/p/myoware.html
