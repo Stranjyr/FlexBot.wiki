@@ -29,7 +29,7 @@ Driving a robot with Maximum Effort
 - Arduino
 - Intel Edison (for wifi)
 - Muse
-- Flex Sensor
+- Flex Sensor = Myoware Muscle Sensor
 
 
 
