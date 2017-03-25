@@ -6,7 +6,7 @@ Driving a robot with Maximum Effort
 
 - [Reference Documents](https://github.com/Stranjyr/FlexBot/wiki/Reference-Documents)
 - [Robot Diagrams](https://github.com/Stranjyr/FlexBot/wiki/Robot-Diagrams)
-- [Wiring Schematics] (https://github.com/Stranjyr/FlexBot/wiki/Wiring-Schematics)
+- [Wiring Schematics](https://github.com/Stranjyr/FlexBot/wiki/Wiring-Schematics)
 
 # Robot Ideas
 
